@@ -502,7 +502,7 @@
 
     exit() {
       addLine(L().exit);
-      setTimeout(() => { window.location.href = 'index.html'; }, 700);
+      setTimeout(() => { window.location.href = '/'; }, 700);
     },
 
     cd() {

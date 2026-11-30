@@ -2,7 +2,8 @@
    Gabriel Nascimento — "terminal editorial"
 
    Regras desta folha:
-   - escuro por padrão, um acento só (o azul do gabriel$)
+   - escuro por padrão, um acento só (o azul do gabriel$); laranja e azul
+     aparecem apenas nas logos de Java e Python dos projetos
    - nenhum raio de borda, nenhuma sombra, nenhum gradiente
    - separação por linhas de 1px, não por cartões
    - tudo alinhado à esquerda; mono só em rótulo, projeto e terminal
@@ -23,6 +24,7 @@
 
   --accent:#6fb4f5;
   --accent-2:#e0b15c;
+  --java:#f0894a;
 
   --sans:'Onest',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
   --mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
@@ -47,6 +49,7 @@
 
   --accent:#0b5c8a;
   --accent-2:#8a5a1e;
+  --java:#a8470a;
 }
 
 @media (prefers-color-scheme: light){
@@ -65,6 +68,7 @@
 
     --accent:#0b5c8a;
     --accent-2:#8a5a1e;
+    --java:#a8470a;
   }
 }
 
@@ -633,10 +637,22 @@ img{max-width:100%;display:block}
 }
 
 .proj__kind{
+  display:inline-flex;
+  align-items:center;
+  gap:5px;
   color:var(--accent);
   font:400 10.5px var(--mono);
   letter-spacing:.1em;
   text-transform:uppercase;
+}
+
+/* Java fica laranja, com a xícara; Python entra com a logo */
+.proj__kind--java{color:var(--java)}
+.proj__logo{
+  flex:none;
+  width:12px;
+  height:12px;
+  display:block;
 }
 
 .proj__name{
