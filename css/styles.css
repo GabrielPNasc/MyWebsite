@@ -685,17 +685,12 @@ img{max-width:100%;display:block}
   gap:10px;
 }
 
-.proj__card .proj__desc{-webkit-line-clamp:2}
+.proj__card .proj__desc{-webkit-line-clamp:3}
 
-/* o destaque: título grande no topo, texto e stack embaixo */
-.proj__feature .proj__body{padding:clamp(20px,2.6vw,30px)}
-.proj__feature .proj__name{
-  max-width:15ch;
-  font-size:clamp(1.5rem,2.9vw,2.05rem);
-  line-height:1.12;
-  letter-spacing:-.03em;
-}
-.proj__feature .proj__desc{font-size:.95rem;-webkit-line-clamp:4}
+/* o destaque usa a mesma tipografia dos cartões, só com mais ar */
+.proj__feature .proj__body{justify-content:center;padding:clamp(20px,2.6vw,28px)}
+.proj__feature .proj__desc{-webkit-line-clamp:4}
+.proj__feature .proj__stack{margin-top:16px}
 
 /* ---------------- log do ano ---------------- */
 

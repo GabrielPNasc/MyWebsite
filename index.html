@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=28">
+  <link rel="stylesheet" href="css/styles.css?v=31">
   <link rel="icon" type="image/png" href="assets/images-removebg-preview.png">
 
   <!-- Aplica o tema salvo antes do primeiro paint, evitando flash de tema errado -->
@@ -141,19 +141,33 @@
     </div>
 
     <div class="proj">
-      <a class="proj__feature" href="https://github.com/GabrielPNasc/Gerador-de-QRCode" target="_blank" rel="noopener noreferrer" aria-label="View the QR Code Generator repository on GitHub" data-i18n-aria-label="projects.qrcode.link">
+      <a class="proj__feature" href="https://github.com/GabrielPNasc/Registro-de-Gastos" target="_blank" rel="noopener noreferrer" aria-label="View the Registro de gastos repository on GitHub" data-i18n-aria-label="projects.gastos.link">
         <span class="proj__go" aria-hidden="true">↗</span>
         <span class="proj__body">
           <span class="proj__head">
             <span class="proj__kind">Java</span>
-            <span class="proj__name" data-i18n="projects.qrcode.title">QR Code Generator</span>
+            <span class="proj__name">Registro de gastos</span>
           </span>
-          <span class="proj__desc" data-i18n="projects.qrcode.text">A REST API that receives a link, processes it and returns the QR Code as a PNG right away. The core lesson was integrating Spring Boot with plain JavaScript and understanding in depth how image files are sent and rendered over HTTP.</span>
-          <span class="proj__stack">Java · Spring Boot · ZXing</span>
+          <span class="proj__desc" data-i18n="projects.gastos.text">Monthly expense tracker: each account keeps its own entries, and the report splits fixed, variable and impulse spending — plus income. A Java and Spring Boot API with PostgreSQL, with login and sign-up already working.</span>
+          <span class="proj__stack">Java 27 · Spring Boot 4.2 · PostgreSQL</span>
         </span>
       </a>
 
       <ul class="proj__list">
+        <li>
+          <a class="proj__card" href="https://github.com/GabrielPNasc/Gerador-de-QRCode" target="_blank" rel="noopener noreferrer" aria-label="View the QR Code Generator repository on GitHub" data-i18n-aria-label="projects.qrcode.link">
+            <span class="proj__body">
+              <span class="proj__head">
+                <span class="proj__row">
+                  <span class="proj__name" data-i18n="projects.qrcode.title">QR Code Generator</span>
+                  <span class="proj__kind">Java</span>
+                </span>
+              </span>
+              <span class="proj__desc" data-i18n="projects.qrcode.text">A REST API that receives a link, processes it and returns the QR Code as a PNG right away. The core lesson was integrating Spring Boot with plain JavaScript and understanding in depth how image files are sent and rendered over HTTP.</span>
+              <span class="proj__stack">Java · Spring Boot · ZXing</span>
+            </span>
+          </a>
+        </li>
         <li>
           <a class="proj__card" href="https://github.com/GabrielPNasc/Sistema-de-Detectacao-de-movimento" target="_blank" rel="noopener noreferrer" aria-label="View the Motion Detection System repository on GitHub" data-i18n-aria-label="projects.motion.link">
             <span class="proj__body">
@@ -165,20 +179,6 @@
               </span>
               <span class="proj__desc" data-i18n="projects.motion.text">Watches the chosen window by the number of pixels changed between frames. When it detects movement, it sounds an alert and automatically sends a WhatsApp message with an image and the time it happened.</span>
               <span class="proj__stack">Python · OpenCV · Selenium</span>
-            </span>
-          </a>
-        </li>
-        <li>
-          <a class="proj__card" href="https://github.com/GabrielPNasc/API_system_login" target="_blank" rel="noopener noreferrer" aria-label="View the Login System API repository on GitHub" data-i18n-aria-label="projects.login.link">
-            <span class="proj__body">
-              <span class="proj__head">
-                <span class="proj__row">
-                  <span class="proj__name" data-i18n="projects.login.title">Login System API</span>
-                  <span class="proj__kind">Java</span>
-                </span>
-              </span>
-              <span class="proj__desc" data-i18n="projects.login.text">An authentication system for user sign-up and login through an API: it receives and validates the credentials and handles communication with the database.</span>
-              <span class="proj__stack">API REST · Spring Boot · Java</span>
             </span>
           </a>
         </li>
